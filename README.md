@@ -169,36 +169,6 @@ This project built and evaluated six deep neural networks for classification pur
 
 Similar performance can be achieved through a bi-directional LSTM setup using time-based MFCC audio features as inputs. Batch Normalisation and RMSprop help the CNN architecture achieve the best performance despite the training instability. Although GAN-augmentation of the training dataset can help to generalise better, it is not effective when it comes to performance.
 
-## 6. Reflection: Invariance and Equivariance in Deep Learning
-
-As a deep learning enthusiast, it is essential for those working with deep learning technologies not just to treat neural networks as black boxes, i.e. just tweaking the hyperparameters and adding layers to achieve better accuracy results, but also to really understand in detail the hidden structural attributes that operate behind the scene to achieve those results.
-
-One such hidden attribute that was discussed in the lab session was Invariance and Equivariance. The ability of a deep machine learning model to retain or transform the output in a predictable and matching manner, when the input undergoes a transformation forms the foundation of the Invariance and Equivariance properties. This characteristic helps models improve their ability to generalise, enabling them to handle and distinguish between new, unforeseen data more effectively. A good deep learning model architecture should aim to enforce a mathematical property through its complexity rather than encouraging it through data.
-
-### Impact of Convolutional Neural Networks
-
-The evolution of Convolutional Neural Networks has had a very profound impact on the deep learning industry by substantially strengthening the invariance and equivariance properties of neural networks. CNNs can achieve good translation equivariance as they use the same filter to slide across an image input, guaranteeing the model mostly cares that a feature exists, rather than giving importance to where it exists.
-
-As discussed in the session, the shallow layers of CNN networks exhibit equivariance early in the training process, while deeper layers take more effort. This mirrors human perception of detecting precise movements faster than recognising abstract concepts.
-
-### Domain-Specific Considerations
-
-At the same time, some examples like in case of self-driving cars and medical CT scans, invariance is actually desirable. In such cases, flipping an input can fundamentally alter its semantic meaning, thus affecting the usability of the model itself.
-
-### Techniques for Achieving Invariance and Equivariance
-
-There are some unique techniques that researchers use to achieve good invariance and equivariance for a deep learning model:
-
-- **Data Augmentation**: A brute-force trick that helps prevent overfitting in deep learning models. It acts as a flexible, practical way to enable models to learn encoded transformations (like rotation or scaling) on input datapoints.
-
-- **For Audio Datasets**: Achieving good invariance and equivariance on a model that takes audio feature inputs presents a complex problem. As observed from the experiment conducted in this project, applying certain transformations does not necessarily change the output as audio datasets exhibit analogous properties. Techniques such as GAN-based dataset augmentation, when used with a complex architecture, can improve dataset quality and enhance model generalisability.
-
-### Recommendations for Future Work
-
-For improvement in the invariance and equivariance properties of a deep learning model in any future experiments, I would suggest the use of a further complex architectural structure, such as an Attention layer in the model. This architecture allows the model to add significance to certain input features that actually hold more importance while predicting outputs.
-
-In conclusion, a thorough understanding of invariance and equivariance is essential for moving beyond naive deep learning practices and towards the construction of reliable, robust, and deployment-ready AI systems.
-
 ## References
 
 [1] "Comp6252 - music genre classification · gitlab." [Online]. Available: https://git.soton.ac.uk/rkb1u25/comp6252-music-genre-classification
